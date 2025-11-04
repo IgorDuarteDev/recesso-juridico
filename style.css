@@ -21,6 +21,7 @@ body {
   color: var(--text);
   font-family: "Inter", sans-serif;
   display: flex;
+  flex-direction: column;
   justify-content: center;
   align-items: center;
   height: 100vh;
@@ -29,20 +30,23 @@ body {
   transition: background 0.5s ease, color 0.5s ease;
 }
 
-/* Aumenta proporção geral da área central */
+main {
+  flex: 1 0 auto;
+}
+
 .container {
   text-align: center;
   background: rgba(255, 255, 255, 0.1);
   backdrop-filter: blur(10px);
-  padding: 3.5rem 4.5rem; /* aumentado */
-  border-radius: 1.5rem; /* bordas mais suaves */
+  padding: 3.5rem 4.5rem;
+  border-radius: 1.5rem;
   box-shadow: 0 6px 35px rgba(0, 0, 0, 0.35);
-  max-width: 700px; /* mais largo */
+  max-width: 700px;
   width: 100%;
 }
 
 h1 {
-  font-size: 2.8rem; /* aumentado */
+  font-size: 2.8rem;
   color: var(--accent);
   margin-bottom: 1rem;
   line-height: 1.3;
@@ -55,14 +59,14 @@ h1 {
 }
 
 #countdown {
-  font-size: 2.4rem; /* destaque maior */
+  font-size: 2.4rem;
   font-weight: 600;
   margin-bottom: 2rem;
 }
 
 .progress-container {
   width: 100%;
-  height: 16px; /* mais espessa */
+  height: 16px;
   background: rgba(255, 255, 255, 0.2);
   border-radius: 12px;
   overflow: hidden;
@@ -76,45 +80,39 @@ h1 {
   transition: width 0.5s ease;
 }
 
-.footer {
-  font-size: 1.1rem;
-  opacity: 0.9;
-  line-height: 1.6;
+.page-wrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: center; 
+  align-items: center;
+  min-height: 100vh;
 }
 
-/* FAQ ampliado */
-.faq {
-  text-align: left;
-  margin-top: 3rem;
-}
 
-.faq h2 {
-  font-size: 1.6rem;
-  color: var(--accent);
-  margin-bottom: 1rem;
-}
-
-.faq h3 {
-  font-size: 1.2rem;
-  margin-top: 1.8rem;
-}
-
-.faq p {
-  font-size: 1.05rem;
-  line-height: 1.7;
-  opacity: 0.95;
-}
-
-/* Rodapé */
-.credits {
-  margin-top: 2rem;
-  font-size: 1rem;
-  opacity: 0.8;
+footer {
+  margin-top: auto;
+  width: 100%;
   text-align: center;
+  padding: 1rem 0;
+  font-size: 0.9rem;
+  color: #cfd8e3;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  background: linear-gradient(180deg, rgba(11, 26, 51, 0.95) 0%, rgba(17, 38, 77, 0.95) 100%);
 }
 
-.credits a {
-  color: var(--accent);
+footer a {
+  color: #f4b83f;
   text-decoration: none;
   font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+footer .processai-logo {
+  height: 18px;
+  vertical-align: middle;
 }
